@@ -1,0 +1,22 @@
+h1{
+    color: blue;
+font-size: 40px;
+    text-shadow: 5px 8px 9px #05084c;
+
+}
+button{
+    background-color: blue;
+    color: aliceblue;
+    width: 150px;
+    padding: 15px;
+    margin-left: 40px;
+    border-radius: 15px;
+}
+button:hover{background-color: aqua}
+h2{
+    color: blue;
+}
+img{
+    width: 250px;
+    height: 350px;
+}
